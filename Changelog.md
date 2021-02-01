@@ -2,6 +2,17 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+## [0.2.0](https://github.com/Stuff-Mods/MHWItemBoxTracker/compare/v0.1.2...v0.2.0) (2021-02-01)
+
+
+### ⚠ BREAKING CHANGES
+
+* renamed project to ItemBoxTracker
+
+### Bug Fixes
+
+* renamed project to ItemBoxTracker ([62278af](https://github.com/Stuff-Mods/MHWItemBoxTracker/commit/62278afbfd237ee597ca0dd338de03e93ca49c51))
+
 ### [0.1.2](https://github.com/Stuff-Mods/MHWItemBoxTracker/compare/v0.1.1...v0.1.2) (2021-02-01)
 
 ### [0.1.1](https://github.com/Stuff-Mods/MHWItemBoxTracker/compare/v0.1.0...v0.1.1) (2021-02-01)
