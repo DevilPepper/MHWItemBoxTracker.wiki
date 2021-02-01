@@ -2,6 +2,14 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+## [0.1.0](https://github.com/Stuff-Mods/MHWItemBoxTracker/compare/v0.0.16...v0.1.0) (2021-02-01)
+
+
+### ⚠ BREAKING CHANGES
+
+* Not compatible with previous versions of HunterPie
+
+* fix!(deps): update plugin to be compatible with HunterPie 1.0.5.x ([bd05c07](https://github.com/Stuff-Mods/MHWItemBoxTracker/commit/bd05c0765a919bba8437a0300732feb33e9e2635))
 
 ### [0.0.16](https://github.com/Stuff-Mods/MHWItemBoxTracker/compare/v0.0.15...v0.0.16) (2021-01-29)
 
