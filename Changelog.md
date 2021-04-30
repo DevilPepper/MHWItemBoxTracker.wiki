@@ -2,6 +2,18 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+### [0.2.23](https://github.com/Stuff-Mods/MHWItemBoxTracker/compare/v0.2.22...v0.2.23) (2021-04-30)
+
+
+### Features
+
+* **settings:** add settings UI with dummy controls ([1ef0d61](https://github.com/Stuff-Mods/MHWItemBoxTracker/commit/1ef0d616c1232d47ca9805b44dfffcb3f768ed6c))
+
+
+### Bug Fixes
+
+* **scripts:** use non ambiguous type name instead of ItemBoxTracker to get assembly version ([e8be2e2](https://github.com/Stuff-Mods/MHWItemBoxTracker/commit/e8be2e28ec2d017c688b1bbcb9c826a524cfd15a))
+
 ### [0.2.23](https://github.com/Stuff-Mods/MHWItemBoxTracker/compare/v0.2.22...v0.2.23) (2021-04-29)
 
 ### [0.2.22](https://github.com/Stuff-Mods/MHWItemBoxTracker/compare/v0.2.21...v0.2.22) (2021-04-21)
