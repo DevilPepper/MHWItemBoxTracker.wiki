@@ -2,6 +2,25 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+## [0.3.0](https://github.com/Stuff-Mods/MHWItemBoxTracker/compare/v0.2.25...v0.3.0) (2021-05-01)
+
+
+### ⚠ BREAKING CHANGES
+
+* **settings:** settings.json has a different format than before. You shouldn't have to do anything. For the forseeable future, ItemBoxTracker will convert your old settings to the new one by copying your list into the Always config
+
+Note: these new options are not in use yet, but they will be soon and there will be a settings menu exposed in HunterPie that you can use to configure them
+
+### Features
+
+* **settings:** create new settings classes to support up comming features ([194fdf8](https://github.com/Stuff-Mods/MHWItemBoxTracker/commit/194fdf8549830c518ba0b7ce1551c727d03df9c1))
+* **settings:** try loading new config or fallback on deprecated config and convert to new one ([cb4273e](https://github.com/Stuff-Mods/MHWItemBoxTracker/commit/cb4273e57417d7640419c62690f7b841d40f8376))
+
+
+### Bug Fixes
+
+* only load item box in event handlers ([4862c65](https://github.com/Stuff-Mods/MHWItemBoxTracker/commit/4862c65240b767b5fa4500ad3ef0eec20993d01f))
+
 ### [0.2.23](https://github.com/Stuff-Mods/MHWItemBoxTracker/compare/v0.2.22...v0.2.23) (2021-04-30)
 
 
