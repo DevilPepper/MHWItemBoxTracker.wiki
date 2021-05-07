@@ -4,6 +4,8 @@ All notable changes to this project will be documented in this file. See [standa
 
 ## [1.1.0](https://github.com/Stuff-Mods/MHWItemBoxTracker/compare/v1.0.0...v1.1.0) (2021-05-07)
 
+> Note: [v1.1.0](https://github.com/Stuff-Mods/MHWItemBoxTracker/releases/tag/v1.1.0)
+> is the last release packed with a JSON schema because it's no longer needed.
 
 ### Features
 
