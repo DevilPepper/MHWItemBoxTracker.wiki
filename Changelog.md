@@ -2,6 +2,31 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+## [1.1.0](https://github.com/Stuff-Mods/MHWItemBoxTracker/compare/v1.0.0...v1.1.0) (2021-05-07)
+
+
+### Features
+
+* **AutoSuggestBox:** add escape key logic ([1915684](https://github.com/Stuff-Mods/MHWItemBoxTracker/commit/1915684268224c50723d4acaa4a1f52edb43146b))
+* **AutoSuggestBox:** use RelayCommands to enable key bindings for Up, Down, and Enter ([d74e568](https://github.com/Stuff-Mods/MHWItemBoxTracker/commit/d74e568c3f231759e8811ca8b503b940be344e50))
+* **buttons:** create MinimalButton style for buttons and add logic to all the buttons ([e13a13e](https://github.com/Stuff-Mods/MHWItemBoxTracker/commit/e13a13e72d59bedf9f35115d31c9525cfbbb04b0))
+* **config:** persist config and load it on start up ([9b59306](https://github.com/Stuff-Mods/MHWItemBoxTracker/commit/9b59306ccd124054f6e76a8edc55fa7ecfceda7d))
+* **ConfigService:** add ConfigService to handle save and loading config in a thread safe way ([cd88013](https://github.com/Stuff-Mods/MHWItemBoxTracker/commit/cd880131bd6fb4f39fc667f856c9f2b5f76ec3b1))
+* **DragAndDropper:** add DragAndDropper higher order component for ListViews ([875e305](https://github.com/Stuff-Mods/MHWItemBoxTracker/commit/875e30586437bd6daf26d1875af9115c8d2c5d74))
+* **item:** add data template for individual item ([ed29218](https://github.com/Stuff-Mods/MHWItemBoxTracker/commit/ed2921886631459278f10d632c858f8b9b02dce5))
+* **search:** add generic search box control ([48ea471](https://github.com/Stuff-Mods/MHWItemBoxTracker/commit/48ea471b7dea6bdfd1eb4cf17eec979b22993b62))
+* **search:** implement items search ([57410c9](https://github.com/Stuff-Mods/MHWItemBoxTracker/commit/57410c9040cd46f2a8f0fd083d49aa3cace117dd))
+* **SetingsTab:** add up and down buttons and some tooltips ([f1a5dad](https://github.com/Stuff-Mods/MHWItemBoxTracker/commit/f1a5dad7e6939ba44dca448f925506e4be75c766))
+* **settings:** add view models that implement INotifyPropertyChanged... 1:1 match with existing POCOs ([26b4002](https://github.com/Stuff-Mods/MHWItemBoxTracker/commit/26b40023bc3deca52b431a98567a380d96719d88))
+* **settings:** mock up the basic layout ([8376516](https://github.com/Stuff-Mods/MHWItemBoxTracker/commit/83765164943d806b9092ffa63591d039a81fd527))
+* **SettingsTab:** add AutoSuggestBox event handlers ([81bb665](https://github.com/Stuff-Mods/MHWItemBoxTracker/commit/81bb6655bee6b19488c852d9fe6d102cf967e065))
+* **tooltip:** add description to tooltip and display ItemId as hexadecimal ([fb7b734](https://github.com/Stuff-Mods/MHWItemBoxTracker/commit/fb7b7343c040af9e6a868f40913afe731bb32734))
+
+
+### Bug Fixes
+
+* **NotifyPropertyChanged:** fix bug where setting viewmodel props for VMs not in the UI throws NPE ([1083e3f](https://github.com/Stuff-Mods/MHWItemBoxTracker/commit/1083e3f8e3d6c1fd914c1c5bcf7a20a5a241d657))
+
 ## [1.0.0](https://github.com/Stuff-Mods/MHWItemBoxTracker/compare/v0.3.0...v1.0.0) (2021-05-01)
 
 ## [0.3.0](https://github.com/Stuff-Mods/MHWItemBoxTracker/compare/v0.2.25...v0.3.0) (2021-05-01)
