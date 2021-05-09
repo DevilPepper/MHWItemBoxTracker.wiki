@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+### [1.1.2](https://github.com/Stuff-Mods/MHWItemBoxTracker/compare/v1.1.1...v1.1.2) (2021-05-09)
+
+
+### Bug Fixes
+
+* **settings:** fix NullReferenceException by checking that GMD is loaded and ask user to launch game if they try to search without GMD ([dea48df](https://github.com/Stuff-Mods/MHWItemBoxTracker/commit/dea48df758acc550f430deed32d0048e8a0cd1eb))
+
 ## [1.1.0](https://github.com/Stuff-Mods/MHWItemBoxTracker/compare/v1.0.0...v1.1.0) (2021-05-07)
 
 > Note: [v1.1.0](https://github.com/Stuff-Mods/MHWItemBoxTracker/releases/tag/v1.1.0)
