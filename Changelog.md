@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+## [1.2.0](https://github.com/Stuff-Mods/MHWItemBoxTracker/compare/v1.1.2...v1.2.0) (2021-05-14)
+
+
+### Features
+
+* **#26 TrackingTabs:** enable tracking lists in all tabs by adding a filter to the list that filters based on whether InVillage is true ([61ace7d](https://github.com/Stuff-Mods/MHWItemBoxTracker/commit/61ace7d6d67b8d4120d95ad0ffa4cc6932cb7e50)), closes [#26](https://github.com/Stuff-Mods/MHWItemBoxTracker/issues/26)
+
 ### [1.1.2](https://github.com/Stuff-Mods/MHWItemBoxTracker/compare/v1.1.1...v1.1.2) (2021-05-09)
 
 
