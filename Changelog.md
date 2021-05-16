@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+## [1.4.0](https://github.com/Stuff-Mods/MHWItemBoxTracker/compare/v1.3.0...v1.4.0) (2021-05-16)
+
+
+### Features
+
+* **tracker:** track craftable items ([1d54d15](https://github.com/Stuff-Mods/MHWItemBoxTracker/commit/1d54d15b790eddd6a0ed62bf3ac1c6560e456ac8))
+
 ## [1.3.0](https://github.com/Stuff-Mods/MHWItemBoxTracker/compare/v1.2.2...v1.3.0) (2021-05-16)
 
 
