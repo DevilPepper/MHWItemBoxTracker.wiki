@@ -2,6 +2,16 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+## [1.3.0](https://github.com/Stuff-Mods/MHWItemBoxTracker/compare/v1.2.2...v1.3.0) (2021-05-16)
+
+
+### Features
+
+* **pouch:** read in amounts from pouch ([ae7507e](https://github.com/Stuff-Mods/MHWItemBoxTracker/commit/ae7507ee280bd1c67246d4399a6a70b0716dcdef))
+* **tracking:** enable the sliders for track box and pouch and display numbers appropriately ([4a20081](https://github.com/Stuff-Mods/MHWItemBoxTracker/commit/4a20081664a4364143977cf7b6ac5027f18c063b))
+* **UI:** add box, pouch, and craftable parts to progress bars ([368b8f0](https://github.com/Stuff-Mods/MHWItemBoxTracker/commit/368b8f0d95627351be934bcc3330e26abd4445ab))
+* **UI:** move progress bar to a separate line and make widget have transparent background ([f40ce81](https://github.com/Stuff-Mods/MHWItemBoxTracker/commit/f40ce812426b871414c737c96b59162fa7110a3a))
+
 ### [1.2.2](https://github.com/Stuff-Mods/MHWItemBoxTracker/compare/v1.2.1...v1.2.2) (2021-05-15)
 
 
