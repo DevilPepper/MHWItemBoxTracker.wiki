@@ -2,6 +2,15 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+### [1.4.2](https://github.com/Stuff-Mods/MHWItemBoxTracker/compare/v1.4.1...v1.4.2) (2021-05-17)
+
+
+### Bug Fixes
+
+* **init:** don't refresh on init because one of the events will fire and then we can properly refresh ([f21f1b2](https://github.com/Stuff-Mods/MHWItemBoxTracker/commit/f21f1b243dc0c4396e1eecf6a03aa06d69536f4c))
+* **overlay:** refresh displayed counts correctly ([fdfcc8e](https://github.com/Stuff-Mods/MHWItemBoxTracker/commit/fdfcc8ec96c8015d574374a042cb8ba3c78b079b))
+* **refresh:** update on inventory(pouch) update ([839b962](https://github.com/Stuff-Mods/MHWItemBoxTracker/commit/839b962a11d4f500cea76b0b85f15a6112097085))
+
 ## [1.4.0](https://github.com/Stuff-Mods/MHWItemBoxTracker/compare/v1.3.0...v1.4.0) (2021-05-16)
 
 
