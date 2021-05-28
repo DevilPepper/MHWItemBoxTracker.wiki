@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+### [1.4.4](https://github.com/Stuff-Mods/MHWItemBoxTracker/compare/v1.4.3...v1.4.4) (2021-05-28)
+
+
+### Bug Fixes
+
+* **deps:** add missing dependencies list ([448f437](https://github.com/Stuff-Mods/MHWItemBoxTracker/commit/448f437989b7227c19d2266c0525315da5ed2a38))
+
 ### [1.4.3](https://github.com/Stuff-Mods/MHWItemBoxTracker/compare/v1.4.2...v1.4.3) (2021-05-17)
 
 
