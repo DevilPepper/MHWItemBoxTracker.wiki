@@ -2,6 +2,14 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+### [1.4.5](https://github.com/Stuff-Mods/MHWItemBoxTracker/compare/v1.4.4...v1.4.5) (2021-06-29)
+
+
+### Bug Fixes
+
+* **widget:** add design mode details and use static resources provided by HunterPie ([eba3b43](https://github.com/Stuff-Mods/MHWItemBoxTracker/commit/eba3b43e78219a974d8b30ee3611d6aebb0eca15))
+* **widget:** override ScaleWidget() to allow resizing ([3c1985f](https://github.com/Stuff-Mods/MHWItemBoxTracker/commit/3c1985fe6607dec54672ff13be939f2946177fed))
+
 ### [1.4.4](https://github.com/Stuff-Mods/MHWItemBoxTracker/compare/v1.4.3...v1.4.4) (2021-05-28)
 
 
